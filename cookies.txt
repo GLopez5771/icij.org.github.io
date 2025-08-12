@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.icij.org	TRUE	/	FALSE	1999999999	route	1754960626.407.571.660375|02edcfbad7486882b623a3d1cacd61be
+www.icij.org	TRUE	/	FALSE	1999999999	SameSite	strict
+
